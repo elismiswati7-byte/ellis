@@ -1,0 +1,6 @@
+{
+  "name": "Kapal Nelayan Dikejar Kapal Bajak Laut",
+  "description": "Media Pembelajaran Interaktif (MPI) berbasis game edukasi dan STEM untuk IPS SMP Kelas 9: Petualangan Menelusuri Asal Usul Kedatangan Nenek Moyang Bangsa Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
